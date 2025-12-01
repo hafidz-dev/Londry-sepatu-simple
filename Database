@@ -1,0 +1,16 @@
+
+
+CREATE TABLE pesanan (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama_pelanggan VARCHAR(100),
+    jenis_sepatu VARCHAR(100),
+    layanan VARCHAR(100),
+    tanggal_masuk DATE,
+    status VARCHAR(50)
+);
+
+-- Sample Data
+INSERT INTO pesanan (nama_pelanggan, jenis_sepatu, layanan, tanggal_masuk, status)
+VALUES 
+('Budi', 'Sneakers', 'Deep Cleaning', '2025-01-01', 'Proses'),
+('Siti', 'Slip On', 'Fast Cleaning', '2025-01-02', 'Selesai');
